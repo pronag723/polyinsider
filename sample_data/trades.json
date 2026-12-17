@@ -1,0 +1,54 @@
+[
+  {
+    "side": "BUY",
+    "asset": "demo-yes",
+    "timestamp": 1750000001,
+    "transactionHash": "demo-trade-1",
+    "conditionId": "demo-market",
+    "proxyWallet": "0xdemo1",
+    "name": "Example 1",
+    "outcome": "Yes",
+    "price": 0.5,
+    "size": 100000,
+    "title": "Example market"
+  },
+  {
+    "side": "BUY",
+    "asset": "demo-yes",
+    "timestamp": 1750000002,
+    "transactionHash": "demo-trade-2",
+    "conditionId": "demo-market",
+    "proxyWallet": "0xdemo2",
+    "name": "Example 2",
+    "outcome": "Yes",
+    "price": 0.5,
+    "size": 200000,
+    "title": "Example market"
+  },
+  {
+    "side": "BUY",
+    "asset": "demo-yes",
+    "timestamp": 1750000003,
+    "transactionHash": "demo-trade-3",
+    "conditionId": "demo-market",
+    "proxyWallet": "0xdemo3",
+    "name": "Example 3",
+    "outcome": "Yes",
+    "price": 0.5,
+    "size": 300000,
+    "title": "Example market"
+  },
+  {
+    "side": "BUY",
+    "asset": "demo-yes",
+    "timestamp": 1750000004,
+    "transactionHash": "demo-trade-4",
+    "conditionId": "demo-market",
+    "proxyWallet": "0xdemo4",
+    "name": "Example 4",
+    "outcome": "Yes",
+    "price": 0.5,
+    "size": 400000,
+    "title": "Example market"
+  }
+]

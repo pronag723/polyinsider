@@ -1,0 +1,28 @@
+[project]
+name = "polyinsider"
+version = "1.0.0"
+description = "Hunt for potential insiders on Polymarket: recently-created wallets placing large, high-conviction trades."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27",
+    "rich>=13.7",
+    "typer>=0.12",
+    "readchar>=4.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "respx>=0.21"]
+
+[project.scripts]
+polyinsider = "polyinsider.cli:app"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["polyinsider*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
